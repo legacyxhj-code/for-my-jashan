@@ -1,260 +1,107 @@
 <!DOCTYPE html>
-<html lang="pa">
+<html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fff1f4">
-<title>Meri pyaari Jashan ❤️</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fff4f6">
+<title>For Jashan — A Little World of Us</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap');
-:root{--rose:#d95f82;--deep:#98445f;--ink:#49333c;--cream:#fff8f5}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'Fredoka',sans-serif;-webkit-font-smoothing:antialiased;background:radial-gradient(circle at 15% 15%,#ffe1e9,transparent 32%),radial-gradient(circle at 90% 80%,#ffe9d8,transparent 28%),var(--cream);overflow-x:hidden}.wrap{width:min(900px,92%);margin:auto}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:56px 18px;position:relative;overflow:hidden}.hero-inner{max-width:720px}.eyebrow{letter-spacing:.06em;font-size:.95rem;color:#b46c80;font-weight:700}.hero h1,.section-title{font-family:'Fredoka',serif;font-weight:600}.hero h1{font-size:clamp(3rem,10vw,6rem);line-height:1.04;margin:18px 0;color:var(--deep)}.hero p{max-width:650px;margin:0 auto 22px;line-height:1.95;color:#785d66;font-size:1.04rem}.question{font-weight:700;color:var(--deep)!important}.btn{border:0;border-radius:999px;padding:14px 25px;font:700 1rem 'Fredoka';cursor:pointer;box-shadow:0 9px 22px #c76a8430;touch-action:manipulation}.yes{background:linear-gradient(135deg,#d95f82,#ef91a9);color:white}.no{background:#fff;color:#916878;border:1px solid #f2d4dc;box-shadow:none;z-index:20}.choices{display:flex;gap:14px;justify-content:center;align-items:center;flex-wrap:wrap;margin:28px auto 0;min-height:62px;position:relative}.tiny{font-size:.9rem;color:#a27b87;margin-top:18px;line-height:1.7;min-height:1.5em}.heart{position:absolute;color:#e78ca5;opacity:.48;animation:float 8s ease-in-out infinite;pointer-events:none}@keyframes float{50%{transform:translateY(-28px) rotate(12deg)}}section{padding:65px 0;position:relative}.panel{background:#ffffffd9;border:1px solid #f6dce3;border-radius:28px;padding:clamp(24px,5vw,48px);box-shadow:0 20px 60px #a65c7410}.section-title{font-size:clamp(2rem,5vw,3.25rem);text-align:center;color:var(--deep);margin:0 0 20px}.lead{text-align:center;line-height:1.9;color:#896b76}.letter{white-space:pre-line;line-height:2;font-size:1.02rem;color:#654c56}.letter p{margin:0 0 20px}.dream-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:25px}.dream{background:#fff7f8;border:1px solid #f6dce3;border-radius:20px;padding:22px;line-height:1.85}.dream h3{color:var(--deep);margin:0 0 8px;font-family:'Fredoka',serif}.couple{font-size:clamp(2.4rem,8vw,4.5rem);text-align:center;letter-spacing:.12em;animation:embrace 2.4s ease-in-out infinite alternate;margin:22px 0}@keyframes embrace{to{transform:scale(1.08) translateY(-5px)}}.final-love{text-align:center;font-weight:800;color:#b84f72;line-height:1.8;overflow-wrap:anywhere;font-size:clamp(1.25rem,4vw,2rem);margin:28px 0}.kissline{text-align:center;font-size:1.5rem;line-height:2}.footer{text-align:center;color:#a27b87;padding:35px 15px 55px}.hidden{display:none!important}.reveal{animation:fade .8s ease both}@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}#kissIntro{position:fixed;inset:0;background:#fff0f5;z-index:100;display:grid;place-items:center;text-align:center}.bigkiss{font-size:clamp(8rem,35vw,18rem);animation:kissPop 1.3s ease both}@keyframes kissPop{0%{transform:scale(.1) rotate(-30deg);opacity:0}65%{transform:scale(1.2) rotate(12deg);opacity:1}100%{transform:scale(1)}}.bubble{position:fixed;bottom:-50px;z-index:99;pointer-events:none;animation:rise 4.5s ease-in forwards}@keyframes rise{to{transform:translateY(-115vh) translateX(var(--drift));opacity:0}}@media(max-width:560px){section{padding:38px 0}.hero{padding:40px 16px}.choices{gap:10px}.btn{padding:13px 19px;font-size:.95rem}.panel{border-radius:22px}.letter{font-size:.97rem}}
-
-.love-scenes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:30px 0 24px}
-.love-scene{position:relative;min-height:205px;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:20px 12px;border-radius:24px;background:linear-gradient(145deg,#fff1f5,#fffaf5);border:1px solid #f3d5df;box-shadow:0 12px 30px #a65c7410}
-.scene-art{height:105px;display:flex;align-items:center;justify-content:center;gap:5px;position:relative;font-size:clamp(2.5rem,6vw,3.7rem)}
-.scene-person{display:inline-block;filter:drop-shadow(0 5px 5px #9b617522);animation:personSway 2.2s ease-in-out infinite alternate}
-.scene-person.right{animation-delay:-1.1s}
-.scene-heart{position:absolute;top:0;left:50%;font-size:1.45rem;animation:heartPop 1.5s ease-in-out infinite}
-.scene-kiss{position:absolute;top:3px;left:48%;font-size:1.8rem;animation:kissFloat 1.8s ease-in-out infinite}
-.scene-hands{font-size:3.4rem;animation:handPulse 1.8s ease-in-out infinite}
-.scene-caption{font-weight:700;color:var(--deep);font-family:'Fredoka',serif;font-size:1.12rem}
-.scene-sub{font-size:.86rem;line-height:1.55;color:#98727f}
-@keyframes personSway{from{transform:translateY(3px) rotate(-5deg)}to{transform:translateY(-5px) rotate(5deg)}}
-@keyframes heartPop{0%,100%{transform:translate(-50%,8px) scale(.7);opacity:.45}50%{transform:translate(-50%,-15px) scale(1.25);opacity:1}}
-@keyframes kissFloat{0%,100%{transform:translate(-50%,8px) rotate(-12deg);opacity:.7}50%{transform:translate(-50%,-13px) rotate(12deg);opacity:1}}
-@keyframes handPulse{0%,100%{transform:scale(.92) rotate(-4deg)}50%{transform:scale(1.12) rotate(4deg)}}
-.scene-sparkle{position:absolute;color:#e88ca6;animation:sparkle 2.5s ease-in-out infinite}
-.scene-sparkle.one{top:14px;left:18px}.scene-sparkle.two{right:18px;bottom:20px;animation-delay:-1.2s}
-@keyframes sparkle{0%,100%{opacity:.25;transform:scale(.7) rotate(0)}50%{opacity:1;transform:scale(1.25) rotate(35deg)}}
-@media(max-width:650px){.love-scenes{grid-template-columns:1fr;gap:12px}.love-scene{min-height:165px}.scene-art{height:82px}}
-
-.gift{font-size:5rem;display:inline-block;animation:giftWiggle 1.5s ease-in-out infinite;cursor:pointer}
-@keyframes giftWiggle{0%,100%{transform:rotate(-5deg) translateY(0)}50%{transform:rotate(5deg) translateY(-8px)}}
-.hug-stage,.dance-stage{min-height:125px;display:grid;place-items:center;font-size:3.5rem;position:relative;overflow:hidden}
-.hug-emoji{display:inline-block;font-size:5rem;filter:drop-shadow(0 7px 10px #9b617522)}.hug-stage.active .hug-emoji{animation:hugPulse .85s ease-in-out 2}
-@keyframes hugPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.22)}}
-@keyframes hugLeft{to{transform:translateX(22px) rotate(8deg)}}@keyframes hugRight{to{transform:translateX(-22px) rotate(-8deg)}}
-.dance-stage.active .dancer{animation:dance 1s ease-in-out infinite alternate}
-@keyframes dance{to{transform:translateY(-12px) rotate(12deg) scale(1.08)}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
-
-/* scrapbook-inspired polish */
-:root{--rose:#c94f78;--deep:#82334f;--ink:#50333f;--cream:#fff7f8}
-body{background-color:#fff7f8;background-image:linear-gradient(90deg,#f7dfe6 1px,transparent 1px),linear-gradient(#f7dfe6 1px,transparent 1px),radial-gradient(circle at 15% 15%,#ffe1e9,transparent 32%),radial-gradient(circle at 90% 80%,#ffe9d8,transparent 28%);background-size:24px 24px,24px 24px,auto,auto;background-blend-mode:soft-light,soft-light,normal,normal}
-.hero:before{content:"";position:absolute;width:min(78vw,620px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#ffdce7 0%,#ffeaf0 48%,#fff4f6 70%,transparent 71%);filter:blur(2px);z-index:0;opacity:.8}
-.hero-inner{position:relative;z-index:1;background:#ffffffb8;border:1px solid #fff;border-radius:34px;padding:clamp(28px,6vw,58px);box-shadow:0 24px 80px #a65c7418;backdrop-filter:blur(8px)}
-.hero h1{letter-spacing:-.035em;text-shadow:0 5px 0 #f9d6e1}
-.panel{background:linear-gradient(145deg,#fffdfdF2,#fff5f7ed);border:1px solid #f1cbd7;box-shadow:0 18px 55px #a65c7418;position:relative}
-.panel:after{content:"";position:absolute;inset:9px;border:1px dashed #edc4d1;border-radius:20px;pointer-events:none;opacity:.7}
-.panel>*{position:relative;z-index:1}
-.section-title{letter-spacing:-.025em}
-.feature-intro{text-align:center;color:#98727f;line-height:1.8;margin:0 auto 22px}
-.feature-card{max-width:620px;margin:0 auto;text-align:center;background:#fff0f4;border:1px dashed #e7aabd;border-radius:24px;padding:25px 20px;box-shadow:inset 0 0 25px #f6dbe4}
-.feature-btn{border:0;border-radius:999px;padding:13px 22px;margin-top:18px;background:linear-gradient(135deg,#c94f78,#ed91ac);color:#fff;font:600 1rem 'Fredoka',sans-serif;box-shadow:0 9px 22px #c76a8430;cursor:pointer;transition:transform .2s,box-shadow .2s}
-.feature-btn:active{transform:scale(.96)}
-.gift{border:0;background:transparent}
-.open-when-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
-.when-card{background:#fff0f4;border:1px solid #f0c9d5;border-radius:20px;overflow:hidden;box-shadow:0 10px 25px #a65c7410}
-.when-card summary{list-style:none;cursor:pointer;min-height:145px;padding:22px 14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;color:var(--deep);font-weight:600}
-.when-card summary::-webkit-details-marker{display:none}
-.envelope{width:66px;height:48px;border-radius:7px;background:linear-gradient(145deg,#f8b9ca,#e98ca8);position:relative;box-shadow:0 6px 12px #b84f7225;display:grid;place-items:center;color:#fff;font-size:1.5rem}
-.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(35deg,transparent 49%,#fff6 50%,transparent 52%),linear-gradient(-35deg,transparent 49%,#fff6 50%,transparent 52%);border-radius:7px}
-.when-card[open] .envelope{transform:translateY(-3px);transition:transform .25s}
-.when-message{padding:0 20px 22px;text-align:center;color:#765563;line-height:1.8;animation:fade .35s ease both}
-.when-hint{font-size:.82rem;color:#a87989;font-weight:400}
-.scrap-note{display:inline-block;background:#fff1c9;color:#8a654a;padding:7px 13px;border-radius:5px;transform:rotate(-2deg);font-size:.85rem;box-shadow:0 4px 10px #8a654a18}
-@media(max-width:560px){.open-when-grid{grid-template-columns:1fr}.when-card summary{min-height:118px;flex-direction:row;justify-content:flex-start;text-align:left;padding:18px}.envelope{flex:0 0 58px;width:58px;height:43px}.hero-inner{border-radius:26px;padding:26px 20px}}
-
-
-/* Romantic visual upgrade: layered paper, animated petals and dimensional heart artwork */
-:root{--blush:#f8dce5;--berry:#a83f64;--peach:#ffe9df}
-.hero{isolation:isolate}
-.hero:after{content:"";position:absolute;inset:auto 0 0;height:24%;background:linear-gradient(transparent,#fff7f8);pointer-events:none;z-index:0}
-.hero-art{width:clamp(150px,30vw,220px);height:auto;margin:0 auto 12px;display:block;overflow:visible;filter:drop-shadow(0 16px 22px #c65c7b35);animation:heartFloat 4s ease-in-out infinite}
-.hero-art .heart-core{transform-origin:150px 125px;animation:heartBeat 2.1s ease-in-out infinite}
-.hero-art .orbit{transform-origin:150px 125px;animation:orbit 13s linear infinite}
-.hero-art .spark{transform-origin:center;animation:spark 2s ease-in-out infinite alternate}
-@keyframes heartFloat{50%{transform:translateY(-9px) rotate(2deg)}}
-@keyframes heartBeat{0%,100%{transform:scale(1)}14%{transform:scale(1.08)}28%{transform:scale(1)}42%{transform:scale(1.045)}}
+:root{--ink:#482c3a;--muted:#896c7b;--rose:#c84f79;--pink:#f4b8c9;--paper:#fff8f8;--line:#f0d5df;--gold:#d9a66c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+button{font:inherit}.shell{width:min(1050px,92%);margin:auto}.hero{min-height:100svh;display:grid;place-items:center;padding:34px 16px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#ffe2eb 0,#fff0f4 35%,#fff8f8 75%)}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #edc6d5;border-radius:50%;width:min(78vw,680px);aspect-ratio:1;opacity:.45;animation:orbit 35s linear infinite}.hero:after{width:min(94vw,820px);animation-direction:reverse;opacity:.24}
 @keyframes orbit{to{transform:rotate(360deg)}}
-@keyframes spark{to{opacity:.25;transform:scale(.65) rotate(25deg)}}
-.hero-inner{border-radius:38px;background:linear-gradient(145deg,#ffffffed,#fff5f8e8);box-shadow:0 28px 90px #9e45631c, inset 0 1px #fff}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff0f4;border:1px solid #f4d2dd;padding:8px 14px;border-radius:999px}
-.panel{overflow:hidden}
-.panel:before{content:"";position:absolute;width:170px;height:170px;border-radius:50%;right:-85px;top:-95px;background:radial-gradient(circle,#ffe0e9aa,transparent 70%);pointer-events:none}
-.dream{position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s;background:linear-gradient(145deg,#fff9fa,#fff0f4)}
-.dream:after{content:"♡";position:absolute;right:14px;bottom:-18px;font-size:5rem;color:#f4c6d4;opacity:.42;transform:rotate(-15deg);pointer-events:none}
-.dream:hover{transform:translateY(-5px);box-shadow:0 15px 28px #a65c7418}
-.love-scene{transition:transform .25s,box-shadow .25s}
-.love-scene:hover{transform:translateY(-5px) rotate(-.5deg);box-shadow:0 18px 34px #a65c7420}
-.feature-card{background:linear-gradient(135deg,#fff0f4,#fff9f4);position:relative}
-.feature-card:before{content:"";position:absolute;inset:10px;border:1px solid #f8dce5;border-radius:17px;pointer-events:none}
-.feature-btn{transition:transform .2s,filter .2s,box-shadow .2s}
-.feature-btn:hover{transform:translateY(-2px);filter:saturate(1.08);box-shadow:0 12px 25px #c76a8440}
-.when-card{transition:transform .2s,box-shadow .2s}
-.when-card:hover{transform:translateY(-3px);box-shadow:0 14px 28px #a65c7418}
-.envelope{background:linear-gradient(145deg,#f6a9bf,#d95f82)}
-.envelope:after{content:"";position:absolute;top:-7px;left:50%;width:13px;height:13px;background:#fff2d9;border:2px solid #d9859e;border-radius:50%;transform:translateX(-50%);box-shadow:0 1px 5px #9d456433}
-.gift{filter:drop-shadow(0 12px 12px #b84f7228);transition:transform .25s}
-.gift:hover{transform:translateY(-7px) rotate(5deg) scale(1.06)}
-.bubble{filter:drop-shadow(0 4px 5px #c65c7b30)}
-/* petals are decorative, light and non-blocking */
-.petal{position:fixed;top:-35px;z-index:2;pointer-events:none;width:13px;height:19px;border-radius:90% 10% 90% 10%;background:linear-gradient(145deg,#ffd6e2,#e98ba7);opacity:.72;animation:petalFall linear forwards}
-@keyframes petalFall{to{transform:translate3d(var(--sway),110vh,0) rotate(540deg);opacity:.05}}
-@media(max-width:560px){.hero-art{width:150px;margin-bottom:7px}.hero-inner{border-radius:27px}.panel:before{width:110px;height:110px}}
-@media(prefers-reduced-motion:reduce){.hero-art,.hero-art *,.dream,.love-scene,.gift{animation:none!important;transition:none!important}}
-
-
-/* Gentle couple animation in the opening scene */
-.couple-hero{width:clamp(190px,34vw,255px);margin:0 auto 8px;animation:heartFloat 4.2s ease-in-out infinite}
-.couple-left,.couple-right{transform-box:fill-box;transform-origin:center bottom;animation:coupleSway 2.8s ease-in-out infinite alternate}
-.couple-right{animation-delay:-1.4s}
-.couple-heart{transform-origin:160px 96px;animation:heartBeat 1.9s ease-in-out infinite}
-.couple-glow{transform-origin:160px 112px;animation:glowPulse 3s ease-in-out infinite alternate}
-@keyframes coupleSway{from{transform:translateY(2px) rotate(-2deg)}to{transform:translateY(-3px) rotate(2deg)}}
-@keyframes glowPulse{from{opacity:.55;transform:scale(.96)}to{opacity:1;transform:scale(1.04)}}
-@media(max-width:560px){.couple-hero{width:190px}}
-@media(prefers-reduced-motion:reduce){.couple-hero,.couple-hero *{animation:none!important}}
+.hero-card{position:relative;z-index:2;width:min(690px,100%);text-align:center;padding:clamp(25px,6vw,58px);border:1px solid #fff;background:#ffffffc9;backdrop-filter:blur(15px);border-radius:34px;box-shadow:0 30px 90px #a84f7020}
+.kicker{display:inline-flex;gap:8px;align-items:center;padding:8px 14px;border-radius:50px;background:#fff0f4;border:1px solid var(--line);color:var(--rose);font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+h1,h2,h3{font-family:'Playfair Display',serif}h1{font-size:clamp(3rem,9vw,6.2rem);line-height:1.02;letter-spacing:-.05em;color:#873953;margin:20px 0 14px}
+.hero-copy{max-width:510px;margin:0 auto;color:var(--muted);line-height:1.85;font-size:1.03rem}.hero-question{font-weight:700;color:var(--ink);margin:24px 0 0}
+.cta-row{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:22px}.btn{border:0;border-radius:50px;padding:14px 23px;cursor:pointer;font-weight:700;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-3px)}.primary{background:linear-gradient(135deg,#c84f79,#e88aa8);color:white;box-shadow:0 12px 25px #c84f7933}.secondary{background:white;color:#9b6479;border:1px solid var(--line)}.tiny-note{min-height:25px;color:#a06c7f;font-size:.9rem;margin-top:16px}
+.hero-art{width:min(230px,55vw);margin:4px auto 0;display:block;filter:drop-shadow(0 14px 20px #b75d7c25);animation:bob 4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-9px)}}
+main{padding:20px 0 70px}.chapter{padding:42px 0}.card{position:relative;overflow:hidden;background:linear-gradient(145deg,#fff,#fff7f8);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,5vw,48px);box-shadow:0 18px 55px #8d456015}.card:after{content:"";position:absolute;inset:9px;border:1px dashed #efced9;border-radius:20px;pointer-events:none;opacity:.7}.card>*{position:relative;z-index:1}
+.eyebrow{text-align:center;color:var(--rose);font-size:.76rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase}.heading{text-align:center;font-size:clamp(2rem,5vw,3.4rem);color:#873953;line-height:1.15;margin:10px 0 15px}.sub{text-align:center;color:var(--muted);line-height:1.85;max-width:680px;margin:0 auto 26px}
+.letter{max-width:720px;margin:0 auto;color:#674d5b;line-height:2;font-size:1.03rem}.letter p{margin:0 0 17px}.signature{font-family:'Playfair Display',serif;color:#a33f65;font-size:1.5rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.tile{border:1px solid var(--line);border-radius:22px;background:#fff0f4;padding:22px 17px;text-align:center;min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;transition:.25s}.tile:hover{transform:translateY(-5px) rotate(-.5deg);box-shadow:0 15px 30px #a84f7018}.tile .art{font-size:2.7rem}.tile h3{margin:0;color:#91425e;font-size:1.22rem}.tile p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.6}
+.interactive{max-width:680px;margin:auto;text-align:center;background:linear-gradient(145deg,#fff0f4,#fffaf4);border:1px solid #efcbd8;border-radius:24px;padding:26px}.display{min-height:76px;display:grid;place-items:center;color:#91425e;font-family:'Playfair Display',serif;font-size:clamp(1.25rem,3vw,1.7rem);line-height:1.5}
+.progress-dots{display:flex;gap:7px;justify-content:center;margin:15px}.dot{width:7px;height:7px;border-radius:50%;background:#edc7d4}.dot.active{background:var(--rose);transform:scale(1.4)}
+.gift{font-size:5rem;border:0;background:none;cursor:pointer;filter:drop-shadow(0 12px 12px #b84f7225);animation:wobble 2s ease-in-out infinite}@keyframes wobble{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg) translateY(-6px)}}
+.envelopes{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.envelope{border:1px solid var(--line);border-radius:18px;background:#fff1f5;padding:20px;cursor:pointer;color:#88405a;font-weight:700;min-height:120px;transition:.2s}.envelope:hover{transform:translateY(-3px);background:#ffe8ef}.envelope span{display:block;font-size:2rem;margin-bottom:8px}.envelope p{font-weight:400;color:var(--muted);font-size:.9rem;line-height:1.6;margin:10px 0 0}
+.dreams{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.dream{border-radius:20px;padding:23px;background:#fff0f4;border:1px solid var(--line);line-height:1.7;color:#765767}.dream h3{font-size:1.3rem;color:#8c3d5a;margin:0 0 8px}
+.final{background:linear-gradient(145deg,#8f3d5c,#c75b7e);color:white;text-align:center;border-radius:28px;padding:clamp(28px,6vw,58px);box-shadow:0 25px 65px #a64a6c35}.final h2{font-size:clamp(2.5rem,7vw,4.6rem);margin:0 0 15px}.final p{line-height:1.9;color:#ffeaf0;max-width:620px;margin:0 auto}.final .big{font-size:clamp(1.2rem,4vw,2rem);font-weight:700;line-height:1.6;margin:24px auto}.footer{text-align:center;padding:35px 15px;color:#a27b87;font-size:.85rem}
+#celebration{position:fixed;inset:0;z-index:50;background:#fff0f5;display:grid;place-items:center;text-align:center;pointer-events:none;opacity:0;transition:opacity .3s}#celebration.show{opacity:1}.kiss{font-size:clamp(7rem,30vw,14rem);animation:pop 1s ease both}@keyframes pop{0%{transform:scale(.1) rotate(-25deg)}65%{transform:scale(1.2) rotate(12deg)}100%{transform:scale(1)}}
+.float{position:fixed;bottom:-45px;z-index:60;pointer-events:none;animation:rise 5s ease-in forwards}@keyframes rise{to{transform:translateY(-115vh) translateX(var(--drift)) rotate(30deg);opacity:0}}
+.hidden{display:none!important}.fade{animation:fade .7s ease both}@keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(max-width:680px){.grid{grid-template-columns:1fr}.tile{min-height:145px}.dreams{grid-template-columns:1fr}.chapter{padding:22px 0}.hero-card{border-radius:26px}.envelopes{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div id="kissIntro" class="hidden"><div><div class="bigkiss">💋</div><p style="color:#98445f;font-weight:700;font-size:1.15rem">Yayyy! Let’s make this cute 💗</p></div></div>
+<div id="celebration"><div><div class="kiss">💋</div><strong style="color:#91425e;font-size:1.2rem">A little world, made just for you.</strong></div></div>
 <header class="hero" id="top">
-<span class="heart" style="left:8%;top:18%;font-size:34px">♡</span><span class="heart" style="right:9%;top:28%;font-size:48px">♥</span><span class="heart" style="left:17%;bottom:13%;font-size:25px">♡</span><span class="heart" style="right:15%;bottom:12%;font-size:32px">♥</span>
-<div class="hero-inner">
-<div class="eyebrow">A tiny happy corner of the internet ✨</div>
-<svg class="hero-art couple-hero" viewBox="0 0 320 230" role="img" aria-label="A sweet animated illustration of two people sharing a gentle hug">
-<defs>
- <linearGradient id="dress" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7a9bf"/><stop offset="1" stop-color="#c94f78"/></linearGradient>
- <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7c5a9"/><stop offset="1" stop-color="#df8b79"/></linearGradient>
- <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
-</defs>
-<ellipse cx="160" cy="203" rx="105" ry="13" fill="#c94f78" opacity=".13" filter="url(#soft)"/>
-<g class="couple-glow"><circle cx="160" cy="112" r="91" fill="#ffe1e9" opacity=".72"/></g>
-<g class="couple-left">
- <path d="M78 193 Q77 139 104 126 Q125 116 145 133 L157 202Z" fill="url(#shirt)"/>
- <circle cx="119" cy="91" r="31" fill="#f1c09e"/>
- <path d="M89 92 Q84 53 119 52 Q151 54 149 89 Q137 70 119 72 Q104 72 89 92Z" fill="#65453e"/>
- <path d="M91 112 Q119 132 144 109" fill="none" stroke="#d58d78" stroke-width="5" stroke-linecap="round"/>
- <path d="M132 137 Q162 147 176 122" fill="none" stroke="#f1c09e" stroke-width="13" stroke-linecap="round"/>
-</g>
-<g class="couple-right">
- <path d="M166 201 Q169 139 194 128 Q220 116 243 139 L252 202Z" fill="url(#dress)"/>
- <circle cx="211" cy="91" r="31" fill="#f3c5a8"/>
- <path d="M180 91 Q174 49 213 51 Q248 53 244 98 Q230 70 208 72 Q193 73 180 91Z" fill="#49343a"/>
- <path d="M184 108 Q212 128 239 107" fill="none" stroke="#d58d78" stroke-width="5" stroke-linecap="round"/>
- <path d="M183 137 Q158 154 142 125" fill="none" stroke="#f3c5a8" stroke-width="13" stroke-linecap="round"/>
-</g>
-<path class="couple-heart" d="M160 83 C151 73 136 81 141 94 C145 104 160 113 160 113 C160 113 176 103 179 93 C183 80 167 73 160 83Z" fill="#d94f7b"/>
-<g fill="#df83a0"><path class="spark" d="M49 89l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/><path class="spark" d="M270 120l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/><path class="spark" d="M247 42l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>
+<div class="hero-card">
+<div class="kicker">✦ A little surprise for one special person ✦</div>
+<svg class="hero-art" viewBox="0 0 240 190" role="img" aria-label="Two little characters sharing a heart">
+<defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#f5b4c7"/><stop offset="1" stop-color="#c84f79"/></linearGradient></defs>
+<ellipse cx="120" cy="166" rx="78" ry="10" fill="#d987a4" opacity=".18"/>
+<circle cx="120" cy="91" r="77" fill="#ffe4ec"/>
+<g><circle cx="83" cy="89" r="25" fill="#e8b18e"/><path d="M59 88Q57 55 84 57Q111 57 108 89Q91 68 72 77Z" fill="#68463f"/><path d="M58 158Q57 119 82 113Q106 116 110 158Z" fill="#e9a0b8"/></g>
+<g><circle cx="157" cy="89" r="25" fill="#f0c3a4"/><path d="M132 88Q131 54 159 56Q185 59 181 91Q165 68 145 77Z" fill="#49343a"/><path d="M130 158Q133 117 157 113Q183 117 184 158Z" fill="url(#a)"/></g>
+<path d="M120 74C108 60 91 76 101 91L120 108L139 91C149 76 132 60 120 74Z" fill="#d64f7a"/>
+<g fill="#d982a0"><path d="M30 72l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="M207 110l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/></g>
 </svg>
-<h1>Meri pyaari jashan ❤️</h1>
-<p>Bas ik vaari meri gall sun lo na... tuhade layi ik chhota jeha surprise te dil di gall rakhi aa. 💗</p>
-<p class="question">Meri gall sunogi na, meri jaan? 👉🏻👈🏻</p>
-<div class="choices"><button class="btn yes" id="yesBtn">Hnji dsso ❤️</button><button class="btn no" id="noBtn">Na mai nhi sunungi 🙈</button></div>
-<div class="tiny" id="tease" aria-live="polite"></div>
+<h1>My Jashan</h1>
+<p class="hero-copy">I made a little corner of the internet just for you. It holds a few feelings, a few silly surprises, and some dreams I quietly smile about.</p>
+<p class="hero-question">Will you take a little walk through it with me?</p>
+<div class="cta-row"><button class="btn primary" id="begin">Let's go 💗</button><button class="btn secondary" id="later">Maybe in a moment</button></div>
+<div class="tiny-note" id="openingNote" aria-live="polite"></div>
 </div></header>
-<main id="mainContent" class="hidden">
-<section><div class="wrap panel reveal"><h2 class="section-title">Ik choti jehi gall, te phir full masti 💗</h2><p class="lead">Mainu pata aa kujh gallan better handle kar sakda si. Teri feelings important ne, te main apne actions naal better show karna chaunda haan. Hun iss page te thoda fun vi hona chahida! 😊</p>
+<main id="journey" class="hidden">
+<section class="chapter"><div class="shell card fade"><div class="eyebrow">A note from my heart</div><h2 class="heading">A few words I wanted you to know</h2>
 <div class="letter">
-<p>Meri wife jashan,</p>
-<p>Je meri kise gall ya action naal tenu bura laggeya, I'm genuinely sorry. Main excuses nahi banauna chaunda — bas apni side ton better communicate te behave karna chaunda haan. Teri comfort te feelings matter kardiyan ne. Te hun chalo, kujh cute cheezaan explore kariye. ❤️</p>
-<p>Mainu tere naal fun trips, random food stops, silly photos te ik dujje de goals celebrate karna imagine karna changa lagda. Future di koi hurry nahi — bas changiyan memories, one step at a time. ✨</p>
-<p>Tu mere lyi bohot special aa. Pyaar sirf words nahi, actions vich vi dikhna chahida — te main oh better karna chaunda haan. 💗</p>
-<p>Teri smile te happiness layi cheers! 🥂❤️</p>
+<p>My Jashan,</p>
+<p>I know there have been moments when I could have handled things better. If my words or actions hurt you, I am genuinely sorry. I am not here to make excuses or ask you to forget anything. I just want you to know that your feelings matter to me, and I want my actions to reflect that more clearly.</p>
+<p>You are someone very special in my life. Even the thought of sharing little everyday moments with you can make an ordinary day feel brighter. I love imagining us laughing over silly things, taking random pictures, finding new places, and cheering each other on.</p>
+<p>I don't want this little website to be a long, sad apology. I want it to make you smile, feel appreciated, and discover a few surprises along the way. So take your time, explore every little corner, and keep the parts that make you happy.</p>
+<p class="signature">With all my love, always. ❤️</p>
 </div></div></section>
-<section><div class="wrap panel reveal"><h2 class="section-title">Ikk chota jeha apna supna...</h2><p class="lead">Imagine: zero plans, favourite snacks, silly jokes te endless hassi. Sounds like a perfect day, right? 😄</p><div class="love-scenes">
-<div class="love-scene"><span class="scene-sparkle one">✦</span><span class="scene-sparkle two">♡</span><div class="scene-art"><span class="scene-person">🧑🏻‍🦱</span><span class="scene-person right">👩🏻‍🦰</span><span class="scene-heart">💗</span></div><div class="scene-caption">Tight wala hug 🫂</div><div class="scene-sub">A cozy hug break, whenever we both feel like it.</div></div>
-<div class="love-scene"><span class="scene-sparkle one">✦</span><span class="scene-sparkle two">♡</span><div class="scene-art"><span class="scene-person">🧑🏻‍🦱</span><span class="scene-person right">👩🏻‍🦰</span><span class="scene-kiss">💋</span></div><div class="scene-caption">Forehead te kiss 💋</div><div class="scene-sub">A tiny forehead kiss and a big smile.</div></div>
-<div class="love-scene"><span class="scene-sparkle one">✦</span><span class="scene-sparkle two">♡</span><div class="scene-art"><span class="scene-hands">🤝🏻</span><span class="scene-heart">💕</span></div><div class="scene-caption">Hath fadd ke walk ❤️</div><div class="scene-sub">Bas appa dove, lammiyan gallan te sohni jehi shaam</div></div>
-</div><p class="lead">Ikk dujje nu kol bitha ke silly, naughty te sweet gllan krde rehna... kade hassna, kade sharmana te kade bina kise reason de ik dujje nu hug kr lena. Bas appa dove ❤️</p></div></section>
-
-
-<section><div class="wrap panel reveal">
-<h2 class="section-title">Kujh reasons... tenu pyaar krn de 💞</h2>
-<p class="feature-intro">Button dabaa te ik choti jehi reason saamne aaugi.</p>
-<div class="feature-card"><div id="reasonText" style="font-family:'Fredoka',serif;color:#98445f;font-size:1.35rem;line-height:1.6">Teri smile mere din nu sohna bna dindi a. ❤️</div><button class="feature-btn" id="reasonBtn">Hor ik reason dasso 💗</button></div>
-</div></section>
-<section><div class="wrap panel reveal">
-<h2 class="section-title">Ik surprise tere lyi 🎁</h2>
-<p class="feature-intro">Tap the gift. Cute little surprise inside!</p>
-<div style="text-align:center"><button id="giftBtn" class="gift" aria-label="Open surprise gift">🎁</button></div>
-<div id="giftReveal" class="reveal-note hidden" style="text-align:center">Surprise! Tere layi unlimited smiles, favourite treats te ik lifetime supply of cute moments. 🎀</div>
-</div></section>
-<section><div class="wrap panel reveal">
-<h2 class="section-title">Instant Hug Station 🫂</h2>
-<p class="feature-intro">Tap karo te ek giant virtual hug receive karo!</p>
-<div class="hug-stage" id="hugStage"><span class="hug-emoji">🫂</span></div>
-<div style="text-align:center"><button class="feature-btn" id="hugBtn">Send a hug! 🫂</button></div>
-</div></section>
-<section><div class="wrap panel reveal">
-<h2 class="section-title">Mini Dance Party 💃🏻🕺🏻</h2>
-<p class="feature-intro">Volume apne hisaab naal rakhi — dance moves bilkul random ho sakde ne. 😄</p>
-<div class="dance-stage" id="danceStage"><span class="dancer">💃🏻</span><span class="dancer">🕺🏻</span></div>
-<div style="text-align:center"><button class="feature-btn" id="danceBtn">Dance shuru kariye ✨</button></div>
-</div></section>
-
-<section><div class="wrap panel reveal">
-<div style="text-align:center;margin-bottom:10px"><span class="scrap-note">tiny mood boosters</span></div>
-<h2 class="section-title">Pick a little happy moment 💌</h2>
-<p class="lead">Mood choose kar te envelope khol. Har ik vich ik mini surprise aa!</p>
-<div class="open-when-grid">
-<details class="when-card"><summary><span class="envelope">♡</span><span>When you need a smile <span class="when-hint">Tap to open</span></span></summary><div class="when-message">Quick reminder: tu awesome aa. Hun ik cute selfie pose maar te apne aap nu 10/10 rating de! 📸</div></details>
-<details class="when-card"><summary><span class="envelope">♡</span><span>When you're bored <span class="when-hint">Tap to open</span></span></summary><div class="when-message">Boredom alert! Apna favourite song la, 20-second dance kar te mainu judge karan da chance de. 😂</div></details>
-<details class="when-card"><summary><span class="envelope">♡</span><span>When you want a hug <span class="when-hint">Tap to open</span></span></summary><div class="when-message">A big squishy virtual hug! 🫂 Hold for 3 seconds... okay, bonus squeeze!</div></details>
-<details class="when-card"><summary><span class="envelope">♡</span><span>When you need a giggle <span class="when-hint">Tap to open</span></span></summary><div class="when-message">Tiny challenge: menu apna sab ton funny emoji combo bhej. Main vi apna best try karanga. 😜</div></details>
-<details class="when-card"><summary><span class="envelope">♡</span><span>When you want a mini date <span class="when-hint">Tap to open</span></span></summary><div class="when-message">Mini date idea: ice cream + long drive playlist + absolutely no boring conversations. 🍦</div></details>
-</div>
-</div></section>
-<section><div class="wrap panel reveal"><h2 class="section-title">Little dreams & fun plans ✨</h2><p class="lead">Kujh cute ideas jo kade na kade try karne aa — no rush, bas fun possibilities!</p><div class="dream-grid">
-<div class="dream"><h3>Duniya ghumna tere nll 🌍</h3>Nvi nvi countries sohni jgahava mtlb tere too ta kuch v jada sohna nhi a te long drives te kthe bohot saari pics lgvange</div>
-<div class="dream"><h3>Dream apne te fhr success ✨</h3>Apne goals achieve krange ikk dujje nu support Krna te hrr choti success celebrate krange</div>
-<div class="dream"><h3>Ikk pyara jeha vdda te tere according ghr 🏡</h3>Jithe sukoon houga apna hsi hougi thodi jhi nok jhol hougi te bohotttttttttttttt sara pyaar houga</div>
-<div class="dream"><h3>One day, our big celebration 🎉</h3>Jdo te je dove eh chahie, apne tareeke naal ik beautiful celebration plan karange. Filhaal ta cake flavours decide karne ne! 🎂</div>
+<section class="chapter"><div class="shell card fade"><div class="eyebrow">Little things I look forward to</div><h2 class="heading">The simple moments sound magical</h2><p class="sub">Not grand plans every day. Just the kind of little moments that become our favourite memories.</p>
+<div class="grid">
+<div class="tile"><div class="art">🫂</div><h3>The longest hugs</h3><p>A warm hug that makes the whole world feel a little quieter.</p></div>
+<div class="tile"><div class="art">🌆</div><h3>Evening walks</h3><p>Holding hands, talking about everything, and forgetting the time.</p></div>
+<div class="tile"><div class="art">🍦</div><h3>Random food dates</h3><p>Finding a new favourite place and definitely ordering dessert.</p></div>
 </div></div></section>
-<section><div class="wrap panel reveal"><h2 class="section-title">One last thing...</h2><p class="letter">Bas eh page tere layi ik choti jehi smile break si. Thanks for exploring it — hun apna favourite part dubara enjoy kar sakdi aa. 💗</p><div class="final-love">You make ordinary moments feel a little more magical. ✨</div><p class="kissline">Made with extra sprinkles, tiny hearts & lots of good vibes. 💗🎀</p></div></section>
+<section class="chapter"><div class="shell card fade"><div class="eyebrow">A tiny interactive surprise</div><h2 class="heading">Reasons you are special to me</h2><p class="sub">Tap the button. I saved a few little reminders here.</p>
+<div class="interactive"><div class="display" id="reason">Your smile can make an ordinary day feel brighter. ❤️</div><div class="progress-dots" id="dots"><i class="dot active"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><button class="btn primary" id="nextReason">Another little reason ✨</button></div></div></section>
+<section class="chapter"><div class="shell card fade"><div class="eyebrow">A gift, just because</div><h2 class="heading">Something small is waiting for you</h2><p class="sub">No clues. No guessing. Just tap the gift.</p><div class="interactive"><button class="gift" id="gift" aria-label="Open your gift">🎁</button><div class="display" id="giftText">A little surprise is hiding inside.</div></div></div></section>
+<section class="chapter"><div class="shell card fade"><div class="eyebrow">Open whenever you like</div><h2 class="heading">Little notes for different moods</h2><p class="sub">Choose an envelope. Each one has a tiny mood-lifter inside.</p>
+<div class="envelopes">
+<button class="envelope" data-note="smile"><span>💌</span>When you need a smile</button>
+<button class="envelope" data-note="bored"><span>🎀</span>When you are bored</button>
+<button class="envelope" data-note="hug"><span>🫂</span>When you want a hug</button>
+<button class="envelope" data-note="dream"><span>🌙</span>When you feel dreamy</button>
+</div><div class="display" id="noteDisplay" style="margin-top:20px">Pick whichever envelope feels right today.</div></div></section>
+<section class="chapter"><div class="shell card fade"><div class="eyebrow">Dreams, not deadlines</div><h2 class="heading">A future full of possibilities</h2><p class="sub">These are the things I sometimes imagine with a smile. No pressure, no rush — just beautiful possibilities to look forward to, if we both choose them.</p>
+<div class="dreams">
+<div class="dream"><h3>See the world together 🌍</h3>Discover new countries, beautiful places, long drives, and take far too many pictures along the way.</div>
+<div class="dream"><h3>Build our dreams ✨</h3>Work towards our goals, support each other's ambitions, and celebrate every little win.</div>
+<div class="dream"><h3>A place to call ours 🏡</h3>A home filled with peace, laughter, playful arguments, comfort, and lots of love.</div>
+<div class="dream"><h3>Our kind of celebration 🎂</h3>One day, if we both want it, celebrate our story in a way that feels completely ours.</div>
+</div></div></section>
+<section class="chapter"><div class="shell final fade"><div class="eyebrow" style="color:#ffdce7">Before you go</div><h2>One last little thing...</h2><p>I hope at least one part of this made you smile. You deserve kindness, happiness, and all the little things that make your heart feel light.</p><div class="big">I really, truly love you so much, my Jashan. ❤️💋🫶🏻🫂🌹</div><p>Sending you the biggest hug and a million kisses. Ummmmmhhhaaaaaa! 💋💋💋</p><div class="cta-row"><button class="btn" style="background:#fff;color:#98445f" id="again">Take me through it again ↻</button></div></div></section>
 </main>
-<footer class="footer" id="footer">A little happiness corner, made just for you ✨</footer>
+<footer class="footer">Made with a whole lot of love, just for Jashan. ✨</footer>
 <script>
-const noBtn=document.getElementById('noBtn'),yesBtn=document.getElementById('yesBtn'),tease=document.getElementById('tease');
-
-function sprinklePetals(count=9){
- for(let i=0;i<count;i++){const p=document.createElement('i');p.className='petal';p.style.left=(Math.random()*100)+'vw';p.style.setProperty('--sway',(Math.random()*160-80)+'px');p.style.animationDuration=(6+Math.random()*5)+'s';p.style.animationDelay=(Math.random()*2)+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),14000)}
-}
-function hearts(){for(let i=0;i<22;i++){const b=document.createElement('span');b.className='bubble';b.textContent=['❤️','💗','💕','🫧'][i%4];b.style.left=Math.random()*100+'vw';b.style.fontSize=(18+Math.random()*22)+'px';b.style.setProperty('--drift',(Math.random()*120-60)+'px');b.style.animationDelay=(Math.random()*.8)+'s';document.body.appendChild(b);setTimeout(()=>b.remove(),5200)}}
-function startExperience(){sprinklePetals(14);document.getElementById('kissIntro').classList.remove('hidden');hearts();setTimeout(()=>{document.getElementById('kissIntro').classList.add('hidden');document.getElementById('mainContent').classList.remove('hidden');document.getElementById('mainContent').classList.add('reveal');document.getElementById('mainContent').scrollIntoView({behavior:'smooth'});document.querySelector('.choices').classList.add('hidden');tease.textContent=''},1300)}
-yesBtn.addEventListener('click',startExperience);
-const noLines=["please sunlo na .....","Aree meri wife sunlo apne husband d....","Mai roo daunga pls sunlo ....","Accha ikk vaari Hnji dsso te click ta kro ....","Agge kuch special hai ....","Apne bcche d sunlo meri jaan ❤️"];
-let noIndex=0;
-noBtn.addEventListener('click',()=>{
- tease.textContent=noLines[noIndex];
- noIndex=(noIndex+1)%noLines.length;
-});
-
-const reasons=["Teri smile mere din nu sohna bna dindi a. ❤️","Tera apna unique andaaz bohot pyaara a.","Tere naal choti choti gallan vi special lagdiyan ne.","Teri khushi mere lyi matter krdi a.","Teri presence naal ordinary moments vi yaadgaar ban jande ne.","Tu jiven a, apni individuality naal bohot special a. 🌷"];
-let reasonIndex=0;
-document.getElementById('reasonBtn').addEventListener('click',()=>{
- let next=reasonIndex;while(reasons.length>1&&next===reasonIndex)next=Math.floor(Math.random()*reasons.length);
- reasonIndex=next;document.getElementById('reasonText').textContent=reasons[reasonIndex];
-});
-document.getElementById('giftBtn').addEventListener('click',()=>{sprinklePetals(18);
- document.getElementById('giftReveal').classList.remove('hidden');
- document.getElementById('giftBtn').textContent='💝';
- hearts();
-});
-document.getElementById('hugBtn').addEventListener('click',()=>{
- const stage=document.getElementById('hugStage');stage.classList.remove('active');void stage.offsetWidth;stage.classList.add('active');hearts();
-});
-document.getElementById('danceBtn').addEventListener('click',()=>{
- const stage=document.getElementById('danceStage');stage.classList.toggle('active');
- document.getElementById('danceBtn').textContent=stage.classList.contains('active')?'Dance rok do 💗':'Dance shuru kariye ✨';
-});
+const $=id=>document.getElementById(id);
+function floatHearts(n=24){for(let i=0;i<n;i++){const e=document.createElement('span');e.className='float';e.textContent=['♡','💗','✨','🌸'][i%4];e.style.left=Math.random()*100+'vw';e.style.fontSize=(18+Math.random()*22)+'px';e.style.setProperty('--drift',(Math.random()*130-65)+'px');e.style.animationDelay=(Math.random()*.8)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),5600)}}
+function petals(n=16){for(let i=0;i<n;i++){const e=document.createElement('span');e.className='float';e.textContent='🌸';e.style.left=Math.random()*100+'vw';e.style.fontSize=(14+Math.random()*16)+'px';e.style.setProperty('--drift',(Math.random()*100-50)+'px');e.style.animationDuration=(4+Math.random()*3)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),7500)}}
+function enter(){const c=$('celebration');c.classList.add('show');floatHearts(30);setTimeout(()=>{c.classList.remove('show');$('journey').classList.remove('hidden');$('journey').classList.add('fade');document.querySelector('.cta-row').classList.add('hidden');$('journey').scrollIntoView({behavior:'smooth'});petals()},1100)}
+$('begin').addEventListener('click',enter);
+$('later').addEventListener('click',()=>$('openingNote').textContent='No rush at all. This little world will be right here whenever you feel like exploring. 💗');
+$('again').addEventListener('click',()=>{window.scrollTo({top:0,behavior:'smooth'});$('journey').classList.add('hidden');document.querySelector('.cta-row').classList.remove('hidden');$('openingNote').textContent='A little journey, whenever you want. ❤️'});
+const reasons=['Your smile can make an ordinary day feel brighter. ❤️','I love the way even small conversations can become special memories.','Your dreams matter, and I want to cheer for every one of them. ✨','You have your own little way of making life feel more colourful.','You are important to me, exactly as you are. 🌷'];
+let ri=0;$('nextReason').addEventListener('click',()=>{ri=(ri+1)%reasons.length;$('reason').textContent=reasons[ri];[...$('dots').children].forEach((d,i)=>d.classList.toggle('active',i===ri));});
+$('gift').addEventListener('click',()=>{$('gift').textContent='💝';$('giftText').textContent='Surprise! You have unlimited virtual hugs, endless dessert dates, and a lifetime supply of silly smiles waiting here. 💗';floatHearts(35);petals(22)});
+const notes={smile:'A tiny reminder: you are wonderful, and I hope something lovely happens to you today. Now give yourself your brightest smile. 📸',bored:'Emergency fun mission: play your favourite song and have a 20-second dance party. Bonus points for dramatic moves. 💃',hug:'Imagine the warmest, safest, biggest hug. Hold it for three seconds. Sending another one just in case. 🫂',dream:'Close your eyes for a moment and imagine a place you would love to see. I hope life takes you somewhere beautiful. 🌙'};
+document.querySelectorAll('[data-note]').forEach(b=>b.addEventListener('click',()=>{$('noteDisplay').textContent=notes[b.dataset.note];floatHearts(9)}));
+document.querySelectorAll('.card').forEach(c=>{const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('fade');io.unobserve(e.target)}}),{threshold:.12});io.observe(c)});
 </script>
-
-<!-- Interactive pixel pet: Oneko.js by adryd325 (MIT). Source: https://github.com/adryd325/oneko.js -->
-<script src="https://raw.githubusercontent.com/adryd325/oneko.js/14bab15a755d0e35cd4ae19c931d96d306f99f42/oneko.js"
- data-cat="https://raw.githubusercontent.com/adryd325/oneko.js/14bab15a755d0e35cd4ae19c931d96d306f99f42/oneko.gif"
- data-persist-position="false"></script>
-<style>
-#oneko{filter:drop-shadow(0 3px 5px #8d4d6740);z-index:9999!important}
-@media(max-width:650px){#oneko{transform:scale(1.15);transform-origin:center}}
-</style>
 </body></html>
