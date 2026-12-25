@@ -102,6 +102,17 @@ body{background-color:#fff7f8;background-image:linear-gradient(90deg,#f7dfe6 1px
 @media(max-width:560px){.hero-art{width:150px;margin-bottom:7px}.hero-inner{border-radius:27px}.panel:before{width:110px;height:110px}}
 @media(prefers-reduced-motion:reduce){.hero-art,.hero-art *,.dream,.love-scene,.gift{animation:none!important;transition:none!important}}
 
+
+/* Gentle couple animation in the opening scene */
+.couple-hero{width:clamp(190px,34vw,255px);margin:0 auto 8px;animation:heartFloat 4.2s ease-in-out infinite}
+.couple-left,.couple-right{transform-box:fill-box;transform-origin:center bottom;animation:coupleSway 2.8s ease-in-out infinite alternate}
+.couple-right{animation-delay:-1.4s}
+.couple-heart{transform-origin:160px 96px;animation:heartBeat 1.9s ease-in-out infinite}
+.couple-glow{transform-origin:160px 112px;animation:glowPulse 3s ease-in-out infinite alternate}
+@keyframes coupleSway{from{transform:translateY(2px) rotate(-2deg)}to{transform:translateY(-3px) rotate(2deg)}}
+@keyframes glowPulse{from{opacity:.55;transform:scale(.96)}to{opacity:1;transform:scale(1.04)}}
+@media(max-width:560px){.couple-hero{width:190px}}
+@media(prefers-reduced-motion:reduce){.couple-hero,.couple-hero *{animation:none!important}}
 </style>
 </head>
 <body>
@@ -109,13 +120,31 @@ body{background-color:#fff7f8;background-image:linear-gradient(90deg,#f7dfe6 1px
 <header class="hero" id="top">
 <span class="heart" style="left:8%;top:18%;font-size:34px">♡</span><span class="heart" style="right:9%;top:28%;font-size:48px">♥</span><span class="heart" style="left:17%;bottom:13%;font-size:25px">♡</span><span class="heart" style="right:15%;bottom:12%;font-size:32px">♥</span>
 <div class="hero-inner">
-<div class="eyebrow">A tiny happy corner of the internet</div>
-<svg class="hero-art" viewBox="0 0 300 250" role="img" aria-label="A glowing pink heart surrounded by little stars">
-<defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb9ce"/><stop offset=".55" stop-color="#e96f97"/><stop offset="1" stop-color="#bd426d"/></linearGradient><radialGradient id="shine"><stop stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
-<ellipse cx="150" cy="211" rx="83" ry="13" fill="#d96e91" opacity=".13"/>
-<g class="orbit" fill="none" stroke="#e9a2b7" stroke-width="1.6" stroke-dasharray="3 8"><ellipse cx="150" cy="125" rx="128" ry="49" transform="rotate(-22 150 125)"/></g>
-<g class="heart-core"><path d="M150 190 C128 169 54 122 67 72 C78 28 132 34 150 72 C171 31 226 29 237 73 C250 122 174 170 150 190Z" fill="url(#hg)"/><path d="M92 76 C100 49 126 49 140 66" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55"/><ellipse cx="112" cy="77" rx="28" ry="18" fill="url(#shine)"/></g>
-<g fill="#e58ba5"><path class="spark" d="M38 83l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><path class="spark" d="M247 139l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path class="spark" d="M218 30l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g><circle cx="55" cy="164" r="5" fill="#f3b5c7"/><circle cx="264" cy="75" r="4" fill="#f3b5c7"/>
+<div class="eyebrow">A tiny happy corner of the internet ✨</div>
+<svg class="hero-art couple-hero" viewBox="0 0 320 230" role="img" aria-label="A sweet animated illustration of two people sharing a gentle hug">
+<defs>
+ <linearGradient id="dress" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7a9bf"/><stop offset="1" stop-color="#c94f78"/></linearGradient>
+ <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7c5a9"/><stop offset="1" stop-color="#df8b79"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<ellipse cx="160" cy="203" rx="105" ry="13" fill="#c94f78" opacity=".13" filter="url(#soft)"/>
+<g class="couple-glow"><circle cx="160" cy="112" r="91" fill="#ffe1e9" opacity=".72"/></g>
+<g class="couple-left">
+ <path d="M78 193 Q77 139 104 126 Q125 116 145 133 L157 202Z" fill="url(#shirt)"/>
+ <circle cx="119" cy="91" r="31" fill="#f1c09e"/>
+ <path d="M89 92 Q84 53 119 52 Q151 54 149 89 Q137 70 119 72 Q104 72 89 92Z" fill="#65453e"/>
+ <path d="M91 112 Q119 132 144 109" fill="none" stroke="#d58d78" stroke-width="5" stroke-linecap="round"/>
+ <path d="M132 137 Q162 147 176 122" fill="none" stroke="#f1c09e" stroke-width="13" stroke-linecap="round"/>
+</g>
+<g class="couple-right">
+ <path d="M166 201 Q169 139 194 128 Q220 116 243 139 L252 202Z" fill="url(#dress)"/>
+ <circle cx="211" cy="91" r="31" fill="#f3c5a8"/>
+ <path d="M180 91 Q174 49 213 51 Q248 53 244 98 Q230 70 208 72 Q193 73 180 91Z" fill="#49343a"/>
+ <path d="M184 108 Q212 128 239 107" fill="none" stroke="#d58d78" stroke-width="5" stroke-linecap="round"/>
+ <path d="M183 137 Q158 154 142 125" fill="none" stroke="#f3c5a8" stroke-width="13" stroke-linecap="round"/>
+</g>
+<path class="couple-heart" d="M160 83 C151 73 136 81 141 94 C145 104 160 113 160 113 C160 113 176 103 179 93 C183 80 167 73 160 83Z" fill="#d94f7b"/>
+<g fill="#df83a0"><path class="spark" d="M49 89l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/><path class="spark" d="M270 120l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/><path class="spark" d="M247 42l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>
 </svg>
 <h1>Meri pyaari jashan ❤️</h1>
 <p>Ajj da mission: tenu thodi jehi smile dena, kujh cute surprises dikhana te ik chota jeha fun break dena. 💗</p>
