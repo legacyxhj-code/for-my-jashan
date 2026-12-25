@@ -63,6 +63,45 @@ body{background-color:#fff7f8;background-image:linear-gradient(90deg,#f7dfe6 1px
 .scrap-note{display:inline-block;background:#fff1c9;color:#8a654a;padding:7px 13px;border-radius:5px;transform:rotate(-2deg);font-size:.85rem;box-shadow:0 4px 10px #8a654a18}
 @media(max-width:560px){.open-when-grid{grid-template-columns:1fr}.when-card summary{min-height:118px;flex-direction:row;justify-content:flex-start;text-align:left;padding:18px}.envelope{flex:0 0 58px;width:58px;height:43px}.hero-inner{border-radius:26px;padding:26px 20px}}
 
+
+/* Romantic visual upgrade: layered paper, animated petals and dimensional heart artwork */
+:root{--blush:#f8dce5;--berry:#a83f64;--peach:#ffe9df}
+.hero{isolation:isolate}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:24%;background:linear-gradient(transparent,#fff7f8);pointer-events:none;z-index:0}
+.hero-art{width:clamp(150px,30vw,220px);height:auto;margin:0 auto 12px;display:block;overflow:visible;filter:drop-shadow(0 16px 22px #c65c7b35);animation:heartFloat 4s ease-in-out infinite}
+.hero-art .heart-core{transform-origin:150px 125px;animation:heartBeat 2.1s ease-in-out infinite}
+.hero-art .orbit{transform-origin:150px 125px;animation:orbit 13s linear infinite}
+.hero-art .spark{transform-origin:center;animation:spark 2s ease-in-out infinite alternate}
+@keyframes heartFloat{50%{transform:translateY(-9px) rotate(2deg)}}
+@keyframes heartBeat{0%,100%{transform:scale(1)}14%{transform:scale(1.08)}28%{transform:scale(1)}42%{transform:scale(1.045)}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes spark{to{opacity:.25;transform:scale(.65) rotate(25deg)}}
+.hero-inner{border-radius:38px;background:linear-gradient(145deg,#ffffffed,#fff5f8e8);box-shadow:0 28px 90px #9e45631c, inset 0 1px #fff}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff0f4;border:1px solid #f4d2dd;padding:8px 14px;border-radius:999px}
+.panel{overflow:hidden}
+.panel:before{content:"";position:absolute;width:170px;height:170px;border-radius:50%;right:-85px;top:-95px;background:radial-gradient(circle,#ffe0e9aa,transparent 70%);pointer-events:none}
+.dream{position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s;background:linear-gradient(145deg,#fff9fa,#fff0f4)}
+.dream:after{content:"♡";position:absolute;right:14px;bottom:-18px;font-size:5rem;color:#f4c6d4;opacity:.42;transform:rotate(-15deg);pointer-events:none}
+.dream:hover{transform:translateY(-5px);box-shadow:0 15px 28px #a65c7418}
+.love-scene{transition:transform .25s,box-shadow .25s}
+.love-scene:hover{transform:translateY(-5px) rotate(-.5deg);box-shadow:0 18px 34px #a65c7420}
+.feature-card{background:linear-gradient(135deg,#fff0f4,#fff9f4);position:relative}
+.feature-card:before{content:"";position:absolute;inset:10px;border:1px solid #f8dce5;border-radius:17px;pointer-events:none}
+.feature-btn{transition:transform .2s,filter .2s,box-shadow .2s}
+.feature-btn:hover{transform:translateY(-2px);filter:saturate(1.08);box-shadow:0 12px 25px #c76a8440}
+.when-card{transition:transform .2s,box-shadow .2s}
+.when-card:hover{transform:translateY(-3px);box-shadow:0 14px 28px #a65c7418}
+.envelope{background:linear-gradient(145deg,#f6a9bf,#d95f82)}
+.envelope:after{content:"";position:absolute;top:-7px;left:50%;width:13px;height:13px;background:#fff2d9;border:2px solid #d9859e;border-radius:50%;transform:translateX(-50%);box-shadow:0 1px 5px #9d456433}
+.gift{filter:drop-shadow(0 12px 12px #b84f7228);transition:transform .25s}
+.gift:hover{transform:translateY(-7px) rotate(5deg) scale(1.06)}
+.bubble{filter:drop-shadow(0 4px 5px #c65c7b30)}
+/* petals are decorative, light and non-blocking */
+.petal{position:fixed;top:-35px;z-index:2;pointer-events:none;width:13px;height:19px;border-radius:90% 10% 90% 10%;background:linear-gradient(145deg,#ffd6e2,#e98ba7);opacity:.72;animation:petalFall linear forwards}
+@keyframes petalFall{to{transform:translate3d(var(--sway),110vh,0) rotate(540deg);opacity:.05}}
+@media(max-width:560px){.hero-art{width:150px;margin-bottom:7px}.hero-inner{border-radius:27px}.panel:before{width:110px;height:110px}}
+@media(prefers-reduced-motion:reduce){.hero-art,.hero-art *,.dream,.love-scene,.gift{animation:none!important;transition:none!important}}
+
 </style>
 </head>
 <body>
@@ -70,7 +109,14 @@ body{background-color:#fff7f8;background-image:linear-gradient(90deg,#f7dfe6 1px
 <header class="hero" id="top">
 <span class="heart" style="left:8%;top:18%;font-size:34px">♡</span><span class="heart" style="right:9%;top:28%;font-size:48px">♥</span><span class="heart" style="left:17%;bottom:13%;font-size:25px">♡</span><span class="heart" style="right:15%;bottom:12%;font-size:32px">♥</span>
 <div class="hero-inner">
-<div class="eyebrow">A tiny happy corner of the internet ✨</div>
+<div class="eyebrow">A tiny happy corner of the internet</div>
+<svg class="hero-art" viewBox="0 0 300 250" role="img" aria-label="A glowing pink heart surrounded by little stars">
+<defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb9ce"/><stop offset=".55" stop-color="#e96f97"/><stop offset="1" stop-color="#bd426d"/></linearGradient><radialGradient id="shine"><stop stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="150" cy="211" rx="83" ry="13" fill="#d96e91" opacity=".13"/>
+<g class="orbit" fill="none" stroke="#e9a2b7" stroke-width="1.6" stroke-dasharray="3 8"><ellipse cx="150" cy="125" rx="128" ry="49" transform="rotate(-22 150 125)"/></g>
+<g class="heart-core"><path d="M150 190 C128 169 54 122 67 72 C78 28 132 34 150 72 C171 31 226 29 237 73 C250 122 174 170 150 190Z" fill="url(#hg)"/><path d="M92 76 C100 49 126 49 140 66" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".55"/><ellipse cx="112" cy="77" rx="28" ry="18" fill="url(#shine)"/></g>
+<g fill="#e58ba5"><path class="spark" d="M38 83l5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/><path class="spark" d="M247 139l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path class="spark" d="M218 30l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g><circle cx="55" cy="164" r="5" fill="#f3b5c7"/><circle cx="264" cy="75" r="4" fill="#f3b5c7"/>
+</svg>
 <h1>Meri pyaari jashan ❤️</h1>
 <p>Ajj da mission: tenu thodi jehi smile dena, kujh cute surprises dikhana te ik chota jeha fun break dena. 💗</p>
 <p class="question">Ready aa apni little surprise world explore karan lyi?</p>
@@ -140,8 +186,12 @@ body{background-color:#fff7f8;background-image:linear-gradient(90deg,#f7dfe6 1px
 <footer class="footer" id="footer">A little happiness corner, made just for you ✨</footer>
 <script>
 const noBtn=document.getElementById('noBtn'),yesBtn=document.getElementById('yesBtn'),tease=document.getElementById('tease');
+
+function sprinklePetals(count=9){
+ for(let i=0;i<count;i++){const p=document.createElement('i');p.className='petal';p.style.left=(Math.random()*100)+'vw';p.style.setProperty('--sway',(Math.random()*160-80)+'px');p.style.animationDuration=(6+Math.random()*5)+'s';p.style.animationDelay=(Math.random()*2)+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),14000)}
+}
 function hearts(){for(let i=0;i<22;i++){const b=document.createElement('span');b.className='bubble';b.textContent=['❤️','💗','💕','🫧'][i%4];b.style.left=Math.random()*100+'vw';b.style.fontSize=(18+Math.random()*22)+'px';b.style.setProperty('--drift',(Math.random()*120-60)+'px');b.style.animationDelay=(Math.random()*.8)+'s';document.body.appendChild(b);setTimeout(()=>b.remove(),5200)}}
-function startExperience(){document.getElementById('kissIntro').classList.remove('hidden');hearts();setTimeout(()=>{document.getElementById('kissIntro').classList.add('hidden');document.getElementById('mainContent').classList.remove('hidden');document.getElementById('mainContent').classList.add('reveal');document.getElementById('mainContent').scrollIntoView({behavior:'smooth'});document.querySelector('.choices').classList.add('hidden');tease.textContent=''},1300)}
+function startExperience(){sprinklePetals(14);document.getElementById('kissIntro').classList.remove('hidden');hearts();setTimeout(()=>{document.getElementById('kissIntro').classList.add('hidden');document.getElementById('mainContent').classList.remove('hidden');document.getElementById('mainContent').classList.add('reveal');document.getElementById('mainContent').scrollIntoView({behavior:'smooth'});document.querySelector('.choices').classList.add('hidden');tease.textContent=''},1300)}
 yesBtn.addEventListener('click',startExperience);
 noBtn.addEventListener('click',startExperience);
 
@@ -151,7 +201,7 @@ document.getElementById('reasonBtn').addEventListener('click',()=>{
  let next=reasonIndex;while(reasons.length>1&&next===reasonIndex)next=Math.floor(Math.random()*reasons.length);
  reasonIndex=next;document.getElementById('reasonText').textContent=reasons[reasonIndex];
 });
-document.getElementById('giftBtn').addEventListener('click',()=>{
+document.getElementById('giftBtn').addEventListener('click',()=>{sprinklePetals(18);
  document.getElementById('giftReveal').classList.remove('hidden');
  document.getElementById('giftBtn').textContent='💝';
  hearts();
