@@ -26,19 +26,6 @@
 @keyframes sparkle{0%,100%{opacity:.25;transform:scale(.7) rotate(0)}50%{opacity:1;transform:scale(1.25) rotate(35deg)}}
 @media(max-width:650px){.love-scenes{grid-template-columns:1fr;gap:12px}.love-scene{min-height:165px}.scene-art{height:82px}}
 
-.interactive-title{font-family:'Playfair Display',serif;color:var(--deep);text-align:center;font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 10px}
-.feature-intro{text-align:center;color:#98727f;line-height:1.8;margin:0 auto 24px;max-width:650px}
-.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:22px}
-.feature-card{background:linear-gradient(145deg,#fff5f7,#fffaf6);border:1px solid #f2d5de;border-radius:22px;padding:20px;text-align:center}
-.feature-card h3{font-family:'Playfair Display',serif;color:var(--deep);margin:8px 0}
-.feature-btn{border:0;border-radius:999px;padding:11px 18px;background:linear-gradient(135deg,#d95f82,#ef91a9);color:white;font-weight:700;font-size:.94rem;cursor:pointer;margin-top:12px;box-shadow:0 8px 20px #c76a8430}
-.envelopes{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}
-.envelope{border:1px solid #f0d2dc;background:#fff8fa;border-radius:18px;padding:18px 12px;cursor:pointer;color:var(--deep);font-weight:700;min-height:115px}
-.envelope span{display:block;font-size:2rem;margin-bottom:8px}
-.reveal-note{margin-top:16px;background:#fff1f5;border-radius:18px;padding:20px;line-height:1.85;color:#704f5c;animation:fade .45s ease both}
-.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
-.moment{border-left:3px solid #e99ab0;background:#fff8fa;padding:15px 16px;border-radius:0 15px 15px 0;line-height:1.65}
-.moment b{display:block;color:var(--deep);margin-bottom:5px}
 .gift{font-size:5rem;display:inline-block;animation:giftWiggle 1.5s ease-in-out infinite;cursor:pointer}
 @keyframes giftWiggle{0%,100%{transform:rotate(-5deg) translateY(0)}50%{transform:rotate(5deg) translateY(-8px)}}
 .hug-stage,.dance-stage{min-height:125px;display:grid;place-items:center;font-size:3.5rem;position:relative;overflow:hidden}
@@ -76,27 +63,8 @@
 <div class="love-scene"><span class="scene-sparkle one">✦</span><span class="scene-sparkle two">♡</span><div class="scene-art"><span class="scene-person">🧑🏻‍🦱</span><span class="scene-person right">👩🏻‍🦰</span><span class="scene-kiss">💋</span></div><div class="scene-caption">Forehead te kiss 💋</div><div class="scene-sub">Te tu sharma ke has pave, meri jaan</div></div>
 <div class="love-scene"><span class="scene-sparkle one">✦</span><span class="scene-sparkle two">♡</span><div class="scene-art"><span class="scene-hands">🤝🏻</span><span class="scene-heart">💕</span></div><div class="scene-caption">Hath fadd ke walk ❤️</div><div class="scene-sub">Bas appa dove, lammiyan gallan te sohni jehi shaam</div></div>
 </div><p class="lead">Ikk dujje nu kol bitha ke silly, naughty te sweet gllan krde rehna... kade hassna, kade sharmana te kade bina kise reason de ik dujje nu hug kr lena. Bas appa dove ❤️</p></div></section>
-<section><div class="wrap panel reveal">
-<h2 class="section-title">Sadde chote chote special moments ❤️</h2>
-<p class="feature-intro">Kujh cute surprises sirf tere lyi... jdo mnn kare open kri, smile kri te enjoy kri. Koi jaldi nhi meri jaan. 🥺</p>
-<h3 class="interactive-title">Open when... 💌</h3>
-<p class="feature-intro">Jdo vi ehna vicho kise feeling di lod hove, envelope khol lavi.</p>
-<div class="envelopes">
-<button class="envelope" data-letter="angry"><span>💌</span>Jdo gussa hove</button>
-<button class="envelope" data-letter="miss"><span>💗</span>Jdo meri yaad aave</button>
-<button class="envelope" data-letter="sad"><span>🌷</span>Jdo smile di lod hove</button>
-<button class="envelope" data-letter="sleep"><span>🌙</span>Jdo good night kehni hove</button>
-</div><div id="letterReveal" class="reveal-note hidden" aria-live="polite"></div>
-</div></section>
-<section><div class="wrap panel reveal">
-<h2 class="section-title">Our little love story 📖</h2>
-<p class="feature-intro">Saddi kahani de kujh chapters... te agge de pages appa apne pyaar, patience te respect naal likhange.</p>
-<div class="timeline">
-<div class="moment"><b>Chapter 1 · Ik hello 🌸</b>Jithe gallan di shuruaat hoi te ik dujje nu jaanan da safar shuru hoya.</div>
-<div class="moment"><b>Chapter 2 · Silly moments 😁</b>Choti choti gallan, hasi, nok-jhok te oh memories jo dil de kol rehndiyan ne.</div>
-<div class="moment"><b>Chapter 3 · Samajhna te sudharna ❤️</b>Ik dujje di feelings sunniyan, galtiyan ton sikhna te actions naal care dikhani.</div>
-<div class="moment"><b>Chapter 4 · Agge di kahani 🫶🏻</b>Je appa dove chahiye, taan hor sohniyan memories ikathe create karniyan.</div>
-</div></div></section>
+
+
 <section><div class="wrap panel reveal">
 <h2 class="section-title">Kujh reasons... tenu pyaar krn de 💞</h2>
 <p class="feature-intro">Button dabaa te ik choti jehi reason saamne aaugi.</p>
@@ -141,15 +109,6 @@ noBtn.addEventListener('pointerdown',dodge);noBtn.addEventListener('click',e=>{e
 function hearts(){for(let i=0;i<34;i++){const b=document.createElement('span');b.className='bubble';b.textContent=['❤️','💗','💕','🫧'][i%4];b.style.left=Math.random()*100+'vw';b.style.fontSize=(18+Math.random()*25)+'px';b.style.setProperty('--drift',(Math.random()*150-75)+'px');b.style.animationDelay=(Math.random()*1.2)+'s';document.body.appendChild(b);setTimeout(()=>b.remove(),5200)}}
 yesBtn.addEventListener('click',()=>{document.getElementById('kissIntro').classList.remove('hidden');hearts();setTimeout(()=>{document.getElementById('kissIntro').classList.add('hidden');document.getElementById('mainContent').classList.remove('hidden');document.getElementById('mainContent').classList.add('reveal');document.getElementById('mainContent').scrollIntoView({behavior:'smooth'});noBtn.style.display='none';tease.textContent=''},1550)});
 
-const letterMessages={
- angry:"Je tu gusse ch a, tera gussa vi sunna chaunda va. Teri feelings mere lyi important ne. Jdo tera mnn hove, appa shaant ho ke gall krange. ❤️",
- miss:"Jdo meri yaad aave, yaad rakhin ke tu mere thoughts ch bohot special jagah rakhdi a. Ik virtual hug tere lyi! 🫂",
- sad:"Meri jaan, ik deep breath lai... tu bohot precious a. Tenu hamesha khush rehn da haq a. Apna khayal rakhin, te jdo dil kare kise apne naal gall kri. 🌷",
- sleep:"Good night meri pyaari jashan. Rabb kare tera kal ajj ton v sohna hove. Sweet dreams, take care. 🌙❤️"
-};
-document.querySelectorAll('[data-letter]').forEach(btn=>btn.addEventListener('click',()=>{
- const box=document.getElementById('letterReveal');box.textContent=letterMessages[btn.dataset.letter];box.classList.remove('hidden');
-}));
 const reasons=["Teri smile mere din nu sohna bna dindi a. ❤️","Tera apna unique andaaz bohot pyaara a.","Tere naal choti choti gallan vi special lagdiyan ne.","Teri khushi mere lyi matter krdi a.","Teri presence naal ordinary moments vi yaadgaar ban jande ne.","Tu jiven a, apni individuality naal bohot special a. 🌷"];
 let reasonIndex=0;
 document.getElementById('reasonBtn').addEventListener('click',()=>{
