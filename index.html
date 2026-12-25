@@ -147,9 +147,9 @@ body{background-color:#fff7f8;background-image:linear-gradient(90deg,#f7dfe6 1px
 <g fill="#df83a0"><path class="spark" d="M49 89l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/><path class="spark" d="M270 120l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/><path class="spark" d="M247 42l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></g>
 </svg>
 <h1>Meri pyaari jashan ❤️</h1>
-<p>Ajj da mission: tenu thodi jehi smile dena, kujh cute surprises dikhana te ik chota jeha fun break dena. 💗</p>
-<p class="question">Ready aa apni little surprise world explore karan lyi?</p>
-<div class="choices"><button class="btn yes" id="yesBtn">Chalo shuru kariye ✨</button><button class="btn no" id="noBtn">Surprise me! 😄</button></div>
+<p>Bas ik vaari meri gall sun lo na... tuhade layi ik chhota jeha surprise te dil di gall rakhi aa. 💗</p>
+<p class="question">Meri gall sunogi na, meri jaan? 👉🏻👈🏻</p>
+<div class="choices"><button class="btn yes" id="yesBtn">Hnji dsso ❤️</button><button class="btn no" id="noBtn">Na mai nhi sunungi 🙈</button></div>
 <div class="tiny" id="tease" aria-live="polite"></div>
 </div></header>
 <main id="mainContent" class="hidden">
@@ -222,7 +222,12 @@ function sprinklePetals(count=9){
 function hearts(){for(let i=0;i<22;i++){const b=document.createElement('span');b.className='bubble';b.textContent=['❤️','💗','💕','🫧'][i%4];b.style.left=Math.random()*100+'vw';b.style.fontSize=(18+Math.random()*22)+'px';b.style.setProperty('--drift',(Math.random()*120-60)+'px');b.style.animationDelay=(Math.random()*.8)+'s';document.body.appendChild(b);setTimeout(()=>b.remove(),5200)}}
 function startExperience(){sprinklePetals(14);document.getElementById('kissIntro').classList.remove('hidden');hearts();setTimeout(()=>{document.getElementById('kissIntro').classList.add('hidden');document.getElementById('mainContent').classList.remove('hidden');document.getElementById('mainContent').classList.add('reveal');document.getElementById('mainContent').scrollIntoView({behavior:'smooth'});document.querySelector('.choices').classList.add('hidden');tease.textContent=''},1300)}
 yesBtn.addEventListener('click',startExperience);
-noBtn.addEventListener('click',startExperience);
+const noLines=["please sunlo na .....","Aree meri wife sunlo apne husband d....","Mai roo daunga pls sunlo ....","Accha ikk vaari Hnji dsso te click ta kro ....","Agge kuch special hai ....","Apne bcche d sunlo meri jaan ❤️"];
+let noIndex=0;
+noBtn.addEventListener('click',()=>{
+ tease.textContent=noLines[noIndex];
+ noIndex=(noIndex+1)%noLines.length;
+});
 
 const reasons=["Teri smile mere din nu sohna bna dindi a. ❤️","Tera apna unique andaaz bohot pyaara a.","Tere naal choti choti gallan vi special lagdiyan ne.","Teri khushi mere lyi matter krdi a.","Teri presence naal ordinary moments vi yaadgaar ban jande ne.","Tu jiven a, apni individuality naal bohot special a. 🌷"];
 let reasonIndex=0;
