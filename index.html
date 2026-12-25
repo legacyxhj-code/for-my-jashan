@@ -29,8 +29,8 @@
 .gift{font-size:5rem;display:inline-block;animation:giftWiggle 1.5s ease-in-out infinite;cursor:pointer}
 @keyframes giftWiggle{0%,100%{transform:rotate(-5deg) translateY(0)}50%{transform:rotate(5deg) translateY(-8px)}}
 .hug-stage,.dance-stage{min-height:125px;display:grid;place-items:center;font-size:3.5rem;position:relative;overflow:hidden}
-.hug-stage.active .hug-left{animation:hugLeft .8s ease forwards}.hug-stage.active .hug-right{animation:hugRight .8s ease forwards}
-.hug-left,.hug-right{display:inline-block}
+.hug-emoji{display:inline-block;font-size:5rem;filter:drop-shadow(0 7px 10px #9b617522)}.hug-stage.active .hug-emoji{animation:hugPulse .85s ease-in-out 2}
+@keyframes hugPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.22)}}
 @keyframes hugLeft{to{transform:translateX(22px) rotate(8deg)}}@keyframes hugRight{to{transform:translateX(-22px) rotate(-8deg)}}
 .dance-stage.active .dancer{animation:dance 1s ease-in-out infinite alternate}
 @keyframes dance{to{transform:translateY(-12px) rotate(12deg) scale(1.08)}}
@@ -79,7 +79,7 @@
 <section><div class="wrap panel reveal">
 <h2 class="section-title">Ik virtual hug meri jaan 🫂</h2>
 <p class="feature-intro">Jdo hug di lod feel hove, button dabayi.</p>
-<div class="hug-stage" id="hugStage"><span class="hug-left">🧑🏻‍🦱</span><span class="hug-right">👩🏻‍🦰</span></div>
+<div class="hug-stage" id="hugStage"><span class="hug-emoji">🫂</span></div>
 <div style="text-align:center"><button class="feature-btn" id="hugBtn">Hugggg! 🫂</button></div>
 </div></section>
 <section><div class="wrap panel reveal">
