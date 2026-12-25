@@ -81,7 +81,7 @@ body{background-color:#fff7f8;background-image:linear-gradient(90deg,#f7dfe6 1px
 <section><div class="wrap panel reveal"><h2 class="section-title">Ik choti jehi gall, te phir full masti 💗</h2><p class="lead">Mainu pata aa kujh gallan better handle kar sakda si. Teri feelings important ne, te main apne actions naal better show karna chaunda haan. Hun iss page te thoda fun vi hona chahida! 😊</p>
 <div class="letter">
 <p>Meri wife jashan,</p>
-<p>Mere too ajj tkk jo v gltia hoyia jin v gllan krke tenu hurt hoya tera dil dukhya ohh sbb lyi mai dill too sorry kehna va feel hundi a menu meri gltia . Mai apni glti justify nhi Krna chaunda bss ehna chauna va ki tuc menu smjho teri hrr feeling mere lyi kinni matter krdi a mai perfect ni a prr mai khud nu tere lyi hrr din better bnauna chauna va teri hrr gll smjhna teri respect Krna te apni ajj tkk d kittiyan hrr glti nu sudharna chauna va . Tu mere lyi bohot hi jada special a mera good luck a meri happiness a. Tere nll choti choti gllan hsii ldna jgdhna te ohh silly moments mere lyi bohot precious ne.</p>
+<p>Je meri kise gall ya action naal tenu bura laggeya, I'm genuinely sorry. Main excuses nahi banauna chaunda — bas apni side ton better communicate te behave karna chaunda haan. Teri comfort te feelings matter kardiyan ne. Te hun chalo, kujh cute cheezaan explore kariye. ❤️</p>
 <p>Mainu tere naal fun trips, random food stops, silly photos te ik dujje de goals celebrate karna imagine karna changa lagda. Future di koi hurry nahi — bas changiyan memories, one step at a time. ✨</p>
 <p>Tu mere lyi bohot special aa. Pyaar sirf words nahi, actions vich vi dikhna chahida — te main oh better karna chaunda haan. 💗</p>
 <p>Teri smile te happiness layi cheers! 🥂❤️</p>
@@ -140,15 +140,10 @@ body{background-color:#fff7f8;background-image:linear-gradient(90deg,#f7dfe6 1px
 <footer class="footer" id="footer">A little happiness corner, made just for you ✨</footer>
 <script>
 const noBtn=document.getElementById('noBtn'),yesBtn=document.getElementById('yesBtn'),tease=document.getElementById('tease');
-const lines=["Hehe, secret button! 😄","Nice try! 😜","Surprise mode activated! ✨","Ek click hor... cute surprises wait kar rahe ne! 💗","Chalo ji, surprise unlock karo! 🎀"];
-let attempts=0;
-function dodge(e){if(e)e.preventDefault();const line=lines[Math.min(attempts,lines.length-1)];tease.textContent=line;attempts++;
- const pad=14,w=noBtn.offsetWidth,h=noBtn.offsetHeight,maxX=Math.max(pad,innerWidth-w-pad),maxY=Math.max(pad,innerHeight-h-pad);
- noBtn.style.position='fixed';noBtn.style.left=(pad+Math.random()*(maxX-pad))+'px';noBtn.style.top=(pad+Math.random()*(maxY-pad))+'px';noBtn.style.transform='rotate('+(Math.random()*12-6)+'deg)';
-}
-noBtn.addEventListener('pointerdown',dodge);noBtn.addEventListener('click',e=>{e.preventDefault();if(!noBtn.style.position)dodge(e)});
-function hearts(){for(let i=0;i<34;i++){const b=document.createElement('span');b.className='bubble';b.textContent=['❤️','💗','💕','🫧'][i%4];b.style.left=Math.random()*100+'vw';b.style.fontSize=(18+Math.random()*25)+'px';b.style.setProperty('--drift',(Math.random()*150-75)+'px');b.style.animationDelay=(Math.random()*1.2)+'s';document.body.appendChild(b);setTimeout(()=>b.remove(),5200)}}
-yesBtn.addEventListener('click',()=>{document.getElementById('kissIntro').classList.remove('hidden');hearts();setTimeout(()=>{document.getElementById('kissIntro').classList.add('hidden');document.getElementById('mainContent').classList.remove('hidden');document.getElementById('mainContent').classList.add('reveal');document.getElementById('mainContent').scrollIntoView({behavior:'smooth'});noBtn.style.display='none';tease.textContent=''},1550)});
+function hearts(){for(let i=0;i<22;i++){const b=document.createElement('span');b.className='bubble';b.textContent=['❤️','💗','💕','🫧'][i%4];b.style.left=Math.random()*100+'vw';b.style.fontSize=(18+Math.random()*22)+'px';b.style.setProperty('--drift',(Math.random()*120-60)+'px');b.style.animationDelay=(Math.random()*.8)+'s';document.body.appendChild(b);setTimeout(()=>b.remove(),5200)}}
+function startExperience(){document.getElementById('kissIntro').classList.remove('hidden');hearts();setTimeout(()=>{document.getElementById('kissIntro').classList.add('hidden');document.getElementById('mainContent').classList.remove('hidden');document.getElementById('mainContent').classList.add('reveal');document.getElementById('mainContent').scrollIntoView({behavior:'smooth'});document.querySelector('.choices').classList.add('hidden');tease.textContent=''},1300)}
+yesBtn.addEventListener('click',startExperience);
+noBtn.addEventListener('click',startExperience);
 
 const reasons=["Teri smile mere din nu sohna bna dindi a. ❤️","Tera apna unique andaaz bohot pyaara a.","Tere naal choti choti gallan vi special lagdiyan ne.","Teri khushi mere lyi matter krdi a.","Teri presence naal ordinary moments vi yaadgaar ban jande ne.","Tu jiven a, apni individuality naal bohot special a. 🌷"];
 let reasonIndex=0;
