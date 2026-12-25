@@ -35,6 +35,34 @@
 .dance-stage.active .dancer{animation:dance 1s ease-in-out infinite alternate}
 @keyframes dance{to{transform:translateY(-12px) rotate(12deg) scale(1.08)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
+/* scrapbook-inspired polish */
+:root{--rose:#c94f78;--deep:#82334f;--ink:#50333f;--cream:#fff7f8}
+body{background-color:#fff7f8;background-image:linear-gradient(90deg,#f7dfe6 1px,transparent 1px),linear-gradient(#f7dfe6 1px,transparent 1px),radial-gradient(circle at 15% 15%,#ffe1e9,transparent 32%),radial-gradient(circle at 90% 80%,#ffe9d8,transparent 28%);background-size:24px 24px,24px 24px,auto,auto;background-blend-mode:soft-light,soft-light,normal,normal}
+.hero:before{content:"";position:absolute;width:min(78vw,620px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#ffdce7 0%,#ffeaf0 48%,#fff4f6 70%,transparent 71%);filter:blur(2px);z-index:0;opacity:.8}
+.hero-inner{position:relative;z-index:1;background:#ffffffb8;border:1px solid #fff;border-radius:34px;padding:clamp(28px,6vw,58px);box-shadow:0 24px 80px #a65c7418;backdrop-filter:blur(8px)}
+.hero h1{letter-spacing:-.035em;text-shadow:0 5px 0 #f9d6e1}
+.panel{background:linear-gradient(145deg,#fffdfdF2,#fff5f7ed);border:1px solid #f1cbd7;box-shadow:0 18px 55px #a65c7418;position:relative}
+.panel:after{content:"";position:absolute;inset:9px;border:1px dashed #edc4d1;border-radius:20px;pointer-events:none;opacity:.7}
+.panel>*{position:relative;z-index:1}
+.section-title{letter-spacing:-.025em}
+.feature-intro{text-align:center;color:#98727f;line-height:1.8;margin:0 auto 22px}
+.feature-card{max-width:620px;margin:0 auto;text-align:center;background:#fff0f4;border:1px dashed #e7aabd;border-radius:24px;padding:25px 20px;box-shadow:inset 0 0 25px #f6dbe4}
+.feature-btn{border:0;border-radius:999px;padding:13px 22px;margin-top:18px;background:linear-gradient(135deg,#c94f78,#ed91ac);color:#fff;font:600 1rem 'Fredoka',sans-serif;box-shadow:0 9px 22px #c76a8430;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.feature-btn:active{transform:scale(.96)}
+.gift{border:0;background:transparent}
+.open-when-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:28px}
+.when-card{background:#fff0f4;border:1px solid #f0c9d5;border-radius:20px;overflow:hidden;box-shadow:0 10px 25px #a65c7410}
+.when-card summary{list-style:none;cursor:pointer;min-height:145px;padding:22px 14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;color:var(--deep);font-weight:600}
+.when-card summary::-webkit-details-marker{display:none}
+.envelope{width:66px;height:48px;border-radius:7px;background:linear-gradient(145deg,#f8b9ca,#e98ca8);position:relative;box-shadow:0 6px 12px #b84f7225;display:grid;place-items:center;color:#fff;font-size:1.5rem}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(35deg,transparent 49%,#fff6 50%,transparent 52%),linear-gradient(-35deg,transparent 49%,#fff6 50%,transparent 52%);border-radius:7px}
+.when-card[open] .envelope{transform:translateY(-3px);transition:transform .25s}
+.when-message{padding:0 20px 22px;text-align:center;color:#765563;line-height:1.8;animation:fade .35s ease both}
+.when-hint{font-size:.82rem;color:#a87989;font-weight:400}
+.scrap-note{display:inline-block;background:#fff1c9;color:#8a654a;padding:7px 13px;border-radius:5px;transform:rotate(-2deg);font-size:.85rem;box-shadow:0 4px 10px #8a654a18}
+@media(max-width:560px){.open-when-grid{grid-template-columns:1fr}.when-card summary{min-height:118px;flex-direction:row;justify-content:flex-start;text-align:left;padding:18px}.envelope{flex:0 0 58px;width:58px;height:43px}.hero-inner{border-radius:26px;padding:26px 20px}}
+
 </style>
 </head>
 <body>
@@ -87,6 +115,19 @@
 <p class="feature-intro">Imagine ik peaceful shaam... halki jehi music te appa dove.</p>
 <div class="dance-stage" id="danceStage"><span class="dancer">💃🏻</span><span class="dancer">🕺🏻</span></div>
 <div style="text-align:center"><button class="feature-btn" id="danceBtn">Dance shuru kariye ✨</button></div>
+</div></section>
+
+<section><div class="wrap panel reveal">
+<div style="text-align:center;margin-bottom:10px"><span class="scrap-note">little letters, just for you</span></div>
+<h2 class="section-title">Open when... 💌</h2>
+<p class="lead">Jdo v dil kare, ehna vicho koi ik envelope khol layi. Har ik vich tere lyi ik choti jehi gll aa.</p>
+<div class="open-when-grid">
+<details class="when-card"><summary><span class="envelope">♡</span><span>Jdo tu mainu miss karein <span class="when-hint">Tap to open</span></span></summary><div class="when-message">Doori hove ya busy din, meri ik simple jehi wish aa — tu apna khayal rakhein. Jdo tera dil kare, main teri gall sunnan lyi haan. ❤️</div></details>
+<details class="when-card"><summary><span class="envelope">♡</span><span>Jdo tu sad feel karein <span class="when-hint">Tap to open</span></span></summary><div class="when-message">Tenu har vele strong bann ke rehn di lod nhi. Apne emotions nu time de, rest kar, te yaad rakhi — teri feelings matter kardiyan ne. 🌷</div></details>
+<details class="when-card"><summary><span class="envelope">♡</span><span>Jdo tenu hug di lod hove <span class="when-hint">Tap to open</span></span></summary><div class="when-message">Eh lai ik virtual hug 🫂 Koi explanation nhi, koi pressure nhi. Bas ik warm hug, jdo tu chaahein.</div></details>
+<details class="when-card"><summary><span class="envelope">♡</span><span>Jdo tu gussa hovein <span class="when-hint">Tap to open</span></span></summary><div class="when-message">Tera gussa vi sunan jog aa. Main defend karan di bajaye pehla samajhan di koshish karanga. Tenu space chahidi hove ta oh vi respect karanga. ❤️</div></details>
+<details class="when-card"><summary><span class="envelope">♡</span><span>Jdo tenu smile chahidi hove <span class="when-hint">Tap to open</span></span></summary><div class="when-message">Bas imagine kar — appa dove bina kise reason de hass rahe aa, silly gallan kar rahe aa, te time da pata hi nhi lag reha. 😊</div></details>
+</div>
 </div></section>
 <section><div class="wrap panel reveal"><h2 class="section-title">Mera favourite future scene pta</h2><p class="lead">Ehh kuch chiza ne jo mai jada trr sochda va akhaan sahmne imagine krda va</p><div class="dream-grid">
 <div class="dream"><h3>Duniya ghumna tere nll 🌍</h3>Nvi nvi countries sohni jgahava mtlb tere too ta kuch v jada sohna nhi a te long drives te kthe bohot saari pics lgvange</div>
